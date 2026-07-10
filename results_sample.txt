@@ -1,0 +1,75 @@
+============================================================
+            PERSONAL FINANCE TRACKER
+============================================================
+
+1. Add New Expense
+2. View All Expenses
+3. Search Expense
+4. Edit Expense
+5. Delete Expense
+6. Generate Monthly Report
+7. View Category Breakdown
+8. Set Budget
+9. Export Data
+10. View Statistics
+11. Backup / Restore
+0. Exit
+
+Enter your choice: 1
+
+Date (DD/MM/YYYY): 10/07/2026
+Amount: 450
+Choose Category: 3
+Description: Grocery Shopping
+
+Expense added successfully!
+
+============================================================
+
+Enter your choice: 2
+
+========== EXPENSE LIST ==========
+
+Date : 10/07/2026
+Amount : ₹450.0
+Category : Shopping
+Description : Grocery Shopping
+
+============================================================
+
+Enter your choice: 5
+
+Enter Category: Shopping
+
+Expense Found
+
+Date : 10/07/2026
+Amount : ₹450.0
+Category : Shopping
+Description : Grocery Shopping
+
+============================================================
+
+Enter your choice: 8
+
+Enter Monthly Budget: ₹8000
+
+Budget updated successfully!
+
+============================================================
+
+Enter your choice: 10
+
+========== STATISTICS ==========
+
+Total Expenses : ₹450.0
+Number of Records : 1
+Highest Expense : ₹450.0
+Lowest Expense : ₹450.0
+
+============================================================
+
+Enter your choice: 0
+
+Thank you for using Personal Finance Tracker!
+============================================================
